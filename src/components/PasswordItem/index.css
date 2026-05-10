@@ -1,0 +1,25 @@
+.password-item {
+  border: 1px solid #94a3b8;
+  border-radius: 10px;
+  width: 250px;
+  padding: 15px;
+  margin: 10px;
+  color: white;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.stars {
+  width: 100px;
+}
+
+.delete-btn {
+  background: transparent;
+  border: none;
+  cursor: pointer;
+}
+
+.delete-icon {
+  width: 20px;
+}
